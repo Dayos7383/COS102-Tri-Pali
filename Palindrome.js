@@ -8,3 +8,5 @@ function isPalindrome(number) {
         return `${number} is NOT a Palindrome.`;
     }
 }
+
+//End of function
